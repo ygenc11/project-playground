@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Breakpoints</title>
+    <link href="/dist/style.css" rel="stylesheet" />
+    <script src="/components/navbar.js"></script>
+  </head>
+  <body class="bg-gradient-to-br from-slate-50 to-indigo-50">
+    <navbar-component></navbar-component>
+    <div class="max-w-6xl mx-auto px-6 py-12">
+      <h1 class="text-4xl font-bold text-gray-900 mb-8">
+        Responsive Breakpoints
+      </h1>
+
+      <!-- Breakpoint Reference -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Breakpoint Reference
+        </h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div class="bg-gray-50 p-4 rounded-lg border-l-4 border-gray-400">
+            <div class="font-bold text-lg mb-1">sm</div>
+            <div class="text-sm text-gray-600">640px minimum width</div>
+          </div>
+          <div class="bg-blue-50 p-4 rounded-lg border-l-4 border-blue-400">
+            <div class="font-bold text-lg mb-1">md</div>
+            <div class="text-sm text-gray-600">768px minimum width</div>
+          </div>
+          <div class="bg-indigo-50 p-4 rounded-lg border-l-4 border-indigo-400">
+            <div class="font-bold text-lg mb-1">lg</div>
+            <div class="text-sm text-gray-600">1024px minimum width</div>
+          </div>
+          <div class="bg-purple-50 p-4 rounded-lg border-l-4 border-purple-400">
+            <div class="font-bold text-lg mb-1">xl</div>
+            <div class="text-sm text-gray-600">1280px minimum width</div>
+          </div>
+          <div class="bg-pink-50 p-4 rounded-lg border-l-4 border-pink-400">
+            <div class="font-bold text-lg mb-1">2xl</div>
+            <div class="text-sm text-gray-600">1536px minimum width</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Responsive Text -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Responsive Text Size
+        </h2>
+        <div class="bg-gradient-to-r from-blue-50 to-purple-50 p-6 rounded-lg">
+          <p
+            class="text-sm md:text-base lg:text-xl xl:text-3xl font-bold text-gray-800"
+          >
+            📱 Resize your browser to see me change!
+          </p>
+          <p class="text-xs text-gray-600 mt-2">
+            sm: text-sm → md: text-base → lg: text-xl → xl: text-3xl
+          </p>
+        </div>
+      </section>
+
+      <!-- Responsive Colors -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Responsive Colors
+        </h2>
+        <div class="grid gap-4">
+          <div
+            class="bg-red-200 md:bg-blue-200 lg:bg-green-200 xl:bg-purple-200 p-6 rounded-lg text-center"
+          >
+            <p class="font-bold">
+              Mobile: Red → Tablet: Blue → Desktop: Green → Large: Purple
+            </p>
+          </div>
+          <div
+            class="text-red-600 md:text-blue-600 lg:text-green-600 xl:text-purple-600 p-4 bg-gray-50 rounded-lg text-center font-semibold"
+          >
+            Text color changes with breakpoints
+          </div>
+        </div>
+      </section>
+
+      <!-- Responsive Layout -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Responsive Grid Layout
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div
+            class="bg-gradient-to-br from-blue-400 to-blue-600 p-6 rounded-lg text-white text-center font-bold"
+          >
+            Box 1
+          </div>
+          <div
+            class="bg-gradient-to-br from-purple-400 to-purple-600 p-6 rounded-lg text-white text-center font-bold"
+          >
+            Box 2
+          </div>
+          <div
+            class="bg-gradient-to-br from-pink-400 to-pink-600 p-6 rounded-lg text-white text-center font-bold"
+          >
+            Box 3
+          </div>
+          <div
+            class="bg-gradient-to-br from-orange-400 to-orange-600 p-6 rounded-lg text-white text-center font-bold"
+          >
+            Box 4
+          </div>
+        </div>
+        <p class="text-sm text-gray-600 mt-4 text-center">
+          Mobile: 1 column → Tablet: 2 columns → Desktop: 4 columns
+        </p>
+      </section>
+
+      <!-- Hide/Show Elements -->
+      <section class="bg-white rounded-xl shadow-md p-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Hide/Show at Breakpoints
+        </h2>
+        <div class="space-y-4">
+          <div
+            class="block md:hidden bg-red-100 border-l-4 border-red-500 p-4 rounded"
+          >
+            <p class="font-bold text-red-700">
+              📱 Visible only on MOBILE (block md:hidden)
+            </p>
+          </div>
+          <div
+            class="hidden md:block lg:hidden bg-blue-100 border-l-4 border-blue-500 p-4 rounded"
+          >
+            <p class="font-bold text-blue-700">
+              💻 Visible only on TABLET (hidden md:block lg:hidden)
+            </p>
+          </div>
+          <div
+            class="hidden lg:block bg-green-100 border-l-4 border-green-500 p-4 rounded"
+          >
+            <p class="font-bold text-green-700">
+              🖥️ Visible only on DESKTOP+ (hidden lg:block)
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tables</title>
+    <link href="/dist/style.css" rel="stylesheet" />
+    <script src="/components/navbar.js"></script>
+  </head>
+  <body class="bg-gradient-to-br from-slate-50 to-orange-50">
+    <navbar-component></navbar-component>
+    <div class="max-w-6xl mx-auto px-6 py-12">
+      <h1 class="text-4xl font-bold text-gray-900 mb-8">Tables</h1>
+
+      <!-- Basic Table -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Basic Table
+        </h2>
+        <div class="overflow-x-auto">
+          <table class="min-w-full border-collapse border border-gray-300">
+            <thead>
+              <tr class="bg-gray-100">
+                <th class="border border-gray-300 px-4 py-2 text-left">Name</th>
+                <th class="border border-gray-300 px-4 py-2 text-left">
+                  Email
+                </th>
+                <th class="border border-gray-300 px-4 py-2 text-left">Role</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="border border-gray-300 px-4 py-2">John Doe</td>
+                <td class="border border-gray-300 px-4 py-2">
+                  john@example.com
+                </td>
+                <td class="border border-gray-300 px-4 py-2">Developer</td>
+              </tr>
+              <tr>
+                <td class="border border-gray-300 px-4 py-2">Jane Smith</td>
+                <td class="border border-gray-300 px-4 py-2">
+                  jane@example.com
+                </td>
+                <td class="border border-gray-300 px-4 py-2">Designer</td>
+              </tr>
+              <tr>
+                <td class="border border-gray-300 px-4 py-2">Bob Johnson</td>
+                <td class="border border-gray-300 px-4 py-2">
+                  bob@example.com
+                </td>
+                <td class="border border-gray-300 px-4 py-2">Manager</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Striped Table -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Striped Table
+        </h2>
+        <div class="overflow-x-auto">
+          <table class="min-w-full">
+            <thead class="bg-blue-500 text-white">
+              <tr>
+                <th class="px-6 py-3 text-left">Product</th>
+                <th class="px-6 py-3 text-left">Price</th>
+                <th class="px-6 py-3 text-left">Stock</th>
+                <th class="px-6 py-3 text-left">Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="bg-gray-50">
+                <td class="px-6 py-4">Laptop</td>
+                <td class="px-6 py-4">$999</td>
+                <td class="px-6 py-4">15</td>
+                <td class="px-6 py-4">
+                  <span
+                    class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm"
+                    >In Stock</span
+                  >
+                </td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-6 py-4">Mouse</td>
+                <td class="px-6 py-4">$29</td>
+                <td class="px-6 py-4">50</td>
+                <td class="px-6 py-4">
+                  <span
+                    class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm"
+                    >In Stock</span
+                  >
+                </td>
+              </tr>
+              <tr class="bg-gray-50">
+                <td class="px-6 py-4">Keyboard</td>
+                <td class="px-6 py-4">$79</td>
+                <td class="px-6 py-4">0</td>
+                <td class="px-6 py-4">
+                  <span
+                    class="bg-red-100 text-red-800 px-3 py-1 rounded-full text-sm"
+                    >Out of Stock</span
+                  >
+                </td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-6 py-4">Monitor</td>
+                <td class="px-6 py-4">$299</td>
+                <td class="px-6 py-4">8</td>
+                <td class="px-6 py-4">
+                  <span
+                    class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm"
+                    >In Stock</span
+                  >
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Hoverable Table -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Hoverable Table
+        </h2>
+        <div class="overflow-x-auto">
+          <table class="min-w-full">
+            <thead
+              class="bg-gradient-to-r from-purple-500 to-pink-500 text-white"
+            >
+              <tr>
+                <th class="px-6 py-3 text-left">User</th>
+                <th class="px-6 py-3 text-left">Department</th>
+                <th class="px-6 py-3 text-left">Location</th>
+                <th class="px-6 py-3 text-left">Actions</th>
+              </tr>
+            </thead>
+            <tbody class="bg-white divide-y divide-gray-200">
+              <tr class="hover:bg-purple-50 transition">
+                <td class="px-6 py-4 font-medium">Alice Brown</td>
+                <td class="px-6 py-4">Engineering</td>
+                <td class="px-6 py-4">San Francisco</td>
+                <td class="px-6 py-4">
+                  <button class="text-blue-600 hover:text-blue-800 mr-3">
+                    Edit
+                  </button>
+                  <button class="text-red-600 hover:text-red-800">
+                    Delete
+                  </button>
+                </td>
+              </tr>
+              <tr class="hover:bg-purple-50 transition">
+                <td class="px-6 py-4 font-medium">Charlie Davis</td>
+                <td class="px-6 py-4">Marketing</td>
+                <td class="px-6 py-4">New York</td>
+                <td class="px-6 py-4">
+                  <button class="text-blue-600 hover:text-blue-800 mr-3">
+                    Edit
+                  </button>
+                  <button class="text-red-600 hover:text-red-800">
+                    Delete
+                  </button>
+                </td>
+              </tr>
+              <tr class="hover:bg-purple-50 transition">
+                <td class="px-6 py-4 font-medium">Diana Evans</td>
+                <td class="px-6 py-4">Sales</td>
+                <td class="px-6 py-4">Chicago</td>
+                <td class="px-6 py-4">
+                  <button class="text-blue-600 hover:text-blue-800 mr-3">
+                    Edit
+                  </button>
+                  <button class="text-red-600 hover:text-red-800">
+                    Delete
+                  </button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Compact Table -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Compact Table
+        </h2>
+        <div class="overflow-x-auto">
+          <table class="min-w-full text-sm">
+            <thead class="bg-gray-800 text-white">
+              <tr>
+                <th class="px-4 py-2 text-left">#</th>
+                <th class="px-4 py-2 text-left">Task</th>
+                <th class="px-4 py-2 text-left">Priority</th>
+                <th class="px-4 py-2 text-left">Status</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-200">
+              <tr>
+                <td class="px-4 py-2">1</td>
+                <td class="px-4 py-2">Fix login bug</td>
+                <td class="px-4 py-2">
+                  <span class="text-red-600 font-semibold">High</span>
+                </td>
+                <td class="px-4 py-2">
+                  <span class="text-yellow-600">In Progress</span>
+                </td>
+              </tr>
+              <tr>
+                <td class="px-4 py-2">2</td>
+                <td class="px-4 py-2">Update documentation</td>
+                <td class="px-4 py-2">
+                  <span class="text-blue-600 font-semibold">Medium</span>
+                </td>
+                <td class="px-4 py-2">
+                  <span class="text-gray-600">Pending</span>
+                </td>
+              </tr>
+              <tr>
+                <td class="px-4 py-2">3</td>
+                <td class="px-4 py-2">Refactor code</td>
+                <td class="px-4 py-2">
+                  <span class="text-green-600 font-semibold">Low</span>
+                </td>
+                <td class="px-4 py-2">
+                  <span class="text-green-600">Done</span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Card-Style Table -->
+      <section class="bg-white rounded-xl shadow-md p-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Card-Style Table
+        </h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div
+            class="border-2 border-blue-200 rounded-lg p-4 hover:shadow-lg transition"
+          >
+            <div class="font-bold text-lg text-blue-600 mb-2">John Doe</div>
+            <div class="text-sm text-gray-600 mb-1">
+              Email: john@example.com
+            </div>
+            <div class="text-sm text-gray-600 mb-3">Role: Developer</div>
+            <div class="flex gap-2">
+              <button
+                class="bg-blue-500 text-white px-3 py-1 rounded text-sm hover:bg-blue-600"
+              >
+                View
+              </button>
+              <button
+                class="bg-gray-500 text-white px-3 py-1 rounded text-sm hover:bg-gray-600"
+              >
+                Edit
+              </button>
+            </div>
+          </div>
+          <div
+            class="border-2 border-purple-200 rounded-lg p-4 hover:shadow-lg transition"
+          >
+            <div class="font-bold text-lg text-purple-600 mb-2">Jane Smith</div>
+            <div class="text-sm text-gray-600 mb-1">
+              Email: jane@example.com
+            </div>
+            <div class="text-sm text-gray-600 mb-3">Role: Designer</div>
+            <div class="flex gap-2">
+              <button
+                class="bg-purple-500 text-white px-3 py-1 rounded text-sm hover:bg-purple-600"
+              >
+                View
+              </button>
+              <button
+                class="bg-gray-500 text-white px-3 py-1 rounded text-sm hover:bg-gray-600"
+              >
+                Edit
+              </button>
+            </div>
+          </div>
+          <div
+            class="border-2 border-pink-200 rounded-lg p-4 hover:shadow-lg transition"
+          >
+            <div class="font-bold text-lg text-pink-600 mb-2">Bob Johnson</div>
+            <div class="text-sm text-gray-600 mb-1">Email: bob@example.com</div>
+            <div class="text-sm text-gray-600 mb-3">Role: Manager</div>
+            <div class="flex gap-2">
+              <button
+                class="bg-pink-500 text-white px-3 py-1 rounded text-sm hover:bg-pink-600"
+              >
+                View
+              </button>
+              <button
+                class="bg-gray-500 text-white px-3 py-1 rounded text-sm hover:bg-gray-600"
+              >
+                Edit
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

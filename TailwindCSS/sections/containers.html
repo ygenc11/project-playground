@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Containers</title>
+    <link href="/dist/style.css" rel="stylesheet" />
+    <script src="/components/navbar.js"></script>
+  </head>
+  <body class="bg-gradient-to-br from-slate-50 to-cyan-50">
+    <navbar-component></navbar-component>
+    <div class="max-w-6xl mx-auto px-6 py-12">
+      <h1 class="text-4xl font-bold text-gray-900 mb-8">
+        Containers & Container Queries
+      </h1>
+
+      <!-- Standard Container -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Standard Container
+        </h2>
+        <div class="container mx-auto bg-blue-100 p-6 rounded-lg">
+          <p class="font-semibold text-blue-800">
+            This is a .container with mx-auto (centered)
+          </p>
+          <p class="text-sm text-blue-600 mt-2">
+            Container has responsive max-widths at each breakpoint
+          </p>
+        </div>
+      </section>
+
+      <!-- Max Width Containers -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Max Width Containers
+        </h2>
+        <div class="space-y-4">
+          <div class="max-w-sm mx-auto bg-purple-100 p-4 rounded-lg">
+            <p class="text-center font-semibold text-purple-800">
+              max-w-sm (384px)
+            </p>
+          </div>
+          <div class="max-w-md mx-auto bg-pink-100 p-4 rounded-lg">
+            <p class="text-center font-semibold text-pink-800">
+              max-w-md (448px)
+            </p>
+          </div>
+          <div class="max-w-lg mx-auto bg-orange-100 p-4 rounded-lg">
+            <p class="text-center font-semibold text-orange-800">
+              max-w-lg (512px)
+            </p>
+          </div>
+          <div class="max-w-xl mx-auto bg-green-100 p-4 rounded-lg">
+            <p class="text-center font-semibold text-green-800">
+              max-w-xl (576px)
+            </p>
+          </div>
+          <div class="max-w-2xl mx-auto bg-blue-100 p-4 rounded-lg">
+            <p class="text-center font-semibold text-blue-800">
+              max-w-2xl (672px)
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Full Width vs Contained -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Full Width vs Contained
+        </h2>
+        <div class="space-y-4">
+          <div
+            class="w-full bg-gradient-to-r from-blue-400 to-purple-400 p-6 rounded-lg"
+          >
+            <p class="text-white font-bold text-center">
+              w-full: Takes full width of parent
+            </p>
+          </div>
+          <div
+            class="w-1/2 mx-auto bg-gradient-to-r from-pink-400 to-orange-400 p-6 rounded-lg"
+          >
+            <p class="text-white font-bold text-center">
+              w-1/2 mx-auto: Half width, centered
+            </p>
+          </div>
+          <div
+            class="max-w-4xl bg-gradient-to-r from-green-400 to-cyan-400 p-6 rounded-lg"
+          >
+            <p class="text-white font-bold text-center">
+              max-w-4xl: Constrained width (896px max)
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Overflow Control -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Overflow Control
+        </h2>
+        <div class="grid md:grid-cols-2 gap-4">
+          <div class="bg-gray-50 p-4 rounded-lg">
+            <p class="font-semibold mb-2">overflow-hidden</p>
+            <div
+              class="h-24 overflow-hidden bg-blue-100 p-3 rounded border-2 border-blue-300"
+            >
+              <p>
+                This content is cut off if it exceeds the height. Lorem ipsum
+                dolor sit amet, consectetur adipiscing elit. Sed do eiusmod
+                tempor incididunt ut labore.
+              </p>
+            </div>
+          </div>
+          <div class="bg-gray-50 p-4 rounded-lg">
+            <p class="font-semibold mb-2">overflow-auto</p>
+            <div
+              class="h-24 overflow-auto bg-green-100 p-3 rounded border-2 border-green-300"
+            >
+              <p>
+                This content is scrollable if it exceeds the height. Lorem ipsum
+                dolor sit amet, consectetur adipiscing elit. Sed do eiusmod
+                tempor incididunt ut labore.
+              </p>
+            </div>
+          </div>
+          <div class="bg-gray-50 p-4 rounded-lg">
+            <p class="font-semibold mb-2">overflow-x-scroll</p>
+            <div
+              class="overflow-x-scroll bg-purple-100 p-3 rounded border-2 border-purple-300"
+            >
+              <div class="w-[600px]">
+                <p>
+                  This content scrolls horizontally. Lorem ipsum dolor sit amet
+                  consectetur adipiscing elit sed do eiusmod tempor.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="bg-gray-50 p-4 rounded-lg">
+            <p class="font-semibold mb-2">overflow-visible</p>
+            <div
+              class="h-24 overflow-visible bg-pink-100 p-3 rounded border-2 border-pink-300"
+            >
+              <p>
+                This content overflows visibly. Lorem ipsum dolor sit amet,
+                consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut
+                labore.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Aspect Ratio -->
+      <section class="bg-white rounded-xl shadow-md p-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Aspect Ratio
+        </h2>
+        <div class="grid md:grid-cols-3 gap-4">
+          <div class="bg-gray-100 rounded-lg overflow-hidden">
+            <div
+              class="aspect-square bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center text-white font-bold"
+            >
+              aspect-square<br />(1:1)
+            </div>
+          </div>
+          <div class="bg-gray-100 rounded-lg overflow-hidden">
+            <div
+              class="aspect-video bg-gradient-to-br from-purple-400 to-purple-600 flex items-center justify-center text-white font-bold"
+            >
+              aspect-video<br />(16:9)
+            </div>
+          </div>
+          <div class="bg-gray-100 rounded-lg overflow-hidden">
+            <div
+              class="aspect-[4/3] bg-gradient-to-br from-pink-400 to-pink-600 flex items-center justify-center text-white font-bold"
+            >
+              aspect-[4/3]<br />(4:3)
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

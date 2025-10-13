@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Grids</title>
+    <link href="/dist/style.css" rel="stylesheet" />
+    <script src="/components/navbar.js"></script>
+  </head>
+  <body class="bg-gradient-to-br from-slate-50 to-emerald-50">
+    <navbar-component></navbar-component>
+    <div class="max-w-6xl mx-auto px-6 py-12">
+      <h1 class="text-4xl font-bold text-gray-900 mb-8">CSS Grid</h1>
+
+      <!-- Basic Grids -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Basic Grid Columns
+        </h2>
+        <div class="space-y-6">
+          <div class="bg-gray-50 p-4 rounded-lg">
+            <p class="font-semibold mb-3 text-gray-700">grid-cols-2</p>
+            <div class="grid grid-cols-2 gap-4">
+              <div class="bg-blue-400 text-white p-4 rounded text-center">
+                1
+              </div>
+              <div class="bg-blue-400 text-white p-4 rounded text-center">
+                2
+              </div>
+              <div class="bg-blue-400 text-white p-4 rounded text-center">
+                3
+              </div>
+              <div class="bg-blue-400 text-white p-4 rounded text-center">
+                4
+              </div>
+            </div>
+          </div>
+          <div class="bg-gray-50 p-4 rounded-lg">
+            <p class="font-semibold mb-3 text-gray-700">grid-cols-3</p>
+            <div class="grid grid-cols-3 gap-4">
+              <div class="bg-purple-400 text-white p-4 rounded text-center">
+                1
+              </div>
+              <div class="bg-purple-400 text-white p-4 rounded text-center">
+                2
+              </div>
+              <div class="bg-purple-400 text-white p-4 rounded text-center">
+                3
+              </div>
+              <div class="bg-purple-400 text-white p-4 rounded text-center">
+                4
+              </div>
+              <div class="bg-purple-400 text-white p-4 rounded text-center">
+                5
+              </div>
+              <div class="bg-purple-400 text-white p-4 rounded text-center">
+                6
+              </div>
+            </div>
+          </div>
+          <div class="bg-gray-50 p-4 rounded-lg">
+            <p class="font-semibold mb-3 text-gray-700">grid-cols-4</p>
+            <div class="grid grid-cols-4 gap-4">
+              <div class="bg-pink-400 text-white p-4 rounded text-center">
+                1
+              </div>
+              <div class="bg-pink-400 text-white p-4 rounded text-center">
+                2
+              </div>
+              <div class="bg-pink-400 text-white p-4 rounded text-center">
+                3
+              </div>
+              <div class="bg-pink-400 text-white p-4 rounded text-center">
+                4
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Responsive Grids -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Responsive Grid
+        </h2>
+        <div class="bg-gray-50 p-4 rounded-lg">
+          <p class="font-semibold mb-3 text-gray-700">
+            grid-cols-1 md:grid-cols-2 lg:grid-cols-4
+          </p>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div
+              class="bg-gradient-to-br from-blue-400 to-blue-600 text-white p-6 rounded text-center font-bold"
+            >
+              Box 1
+            </div>
+            <div
+              class="bg-gradient-to-br from-purple-400 to-purple-600 text-white p-6 rounded text-center font-bold"
+            >
+              Box 2
+            </div>
+            <div
+              class="bg-gradient-to-br from-pink-400 to-pink-600 text-white p-6 rounded text-center font-bold"
+            >
+              Box 3
+            </div>
+            <div
+              class="bg-gradient-to-br from-orange-400 to-orange-600 text-white p-6 rounded text-center font-bold"
+            >
+              Box 4
+            </div>
+          </div>
+          <p class="text-sm text-gray-600 mt-3 text-center">
+            Resize browser to see grid change!
+          </p>
+        </div>
+      </section>
+
+      <!-- Grid Span -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Grid Column Span
+        </h2>
+        <div class="bg-gray-50 p-4 rounded-lg">
+          <div class="grid grid-cols-3 gap-4">
+            <div
+              class="col-span-3 bg-green-400 text-white p-6 rounded text-center font-bold"
+            >
+              col-span-3 (Full Width)
+            </div>
+            <div
+              class="col-span-2 bg-blue-400 text-white p-6 rounded text-center font-bold"
+            >
+              col-span-2
+            </div>
+            <div
+              class="col-span-1 bg-purple-400 text-white p-6 rounded text-center font-bold"
+            >
+              col-span-1
+            </div>
+            <div
+              class="col-span-1 bg-pink-400 text-white p-6 rounded text-center"
+            >
+              1
+            </div>
+            <div
+              class="col-span-1 bg-pink-400 text-white p-6 rounded text-center"
+            >
+              1
+            </div>
+            <div
+              class="col-span-1 bg-pink-400 text-white p-6 rounded text-center"
+            >
+              1
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Grid Row Span -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Grid Row Span
+        </h2>
+        <div class="bg-gray-50 p-4 rounded-lg">
+          <div class="grid grid-cols-3 grid-rows-3 gap-4">
+            <div
+              class="row-span-3 bg-gradient-to-b from-blue-400 to-blue-600 text-white p-6 rounded flex items-center justify-center font-bold"
+            >
+              row-span-3
+            </div>
+            <div
+              class="row-span-2 col-span-2 bg-gradient-to-br from-purple-400 to-purple-600 text-white p-6 rounded flex items-center justify-center font-bold"
+            >
+              row-span-2 col-span-2
+            </div>
+            <div
+              class="col-span-2 bg-pink-400 text-white p-6 rounded flex items-center justify-center font-bold"
+            >
+              Normal Cell
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gap Spacing -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Grid Gap
+        </h2>
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="bg-gray-50 p-4 rounded-lg">
+            <p class="font-semibold mb-3 text-sm">gap-2</p>
+            <div class="grid grid-cols-3 gap-2">
+              <div class="bg-orange-400 p-3 rounded"></div>
+              <div class="bg-orange-400 p-3 rounded"></div>
+              <div class="bg-orange-400 p-3 rounded"></div>
+              <div class="bg-orange-400 p-3 rounded"></div>
+              <div class="bg-orange-400 p-3 rounded"></div>
+              <div class="bg-orange-400 p-3 rounded"></div>
+            </div>
+          </div>
+          <div class="bg-gray-50 p-4 rounded-lg">
+            <p class="font-semibold mb-3 text-sm">gap-4</p>
+            <div class="grid grid-cols-3 gap-4">
+              <div class="bg-cyan-400 p-3 rounded"></div>
+              <div class="bg-cyan-400 p-3 rounded"></div>
+              <div class="bg-cyan-400 p-3 rounded"></div>
+              <div class="bg-cyan-400 p-3 rounded"></div>
+              <div class="bg-cyan-400 p-3 rounded"></div>
+              <div class="bg-cyan-400 p-3 rounded"></div>
+            </div>
+          </div>
+          <div class="bg-gray-50 p-4 rounded-lg">
+            <p class="font-semibold mb-3 text-sm">gap-8</p>
+            <div class="grid grid-cols-3 gap-8">
+              <div class="bg-rose-400 p-3 rounded"></div>
+              <div class="bg-rose-400 p-3 rounded"></div>
+              <div class="bg-rose-400 p-3 rounded"></div>
+              <div class="bg-rose-400 p-3 rounded"></div>
+              <div class="bg-rose-400 p-3 rounded"></div>
+              <div class="bg-rose-400 p-3 rounded"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Auto Fit & Fill -->
+      <section class="bg-white rounded-xl shadow-md p-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Auto-fit Grid
+        </h2>
+        <div class="bg-gray-50 p-4 rounded-lg">
+          <p class="font-semibold mb-3 text-gray-700">
+            grid-cols-[repeat(auto-fit,minmax(150px,1fr))]
+          </p>
+          <div
+            class="grid grid-cols-[repeat(auto-fit,minmax(150px,1fr))] gap-4"
+          >
+            <div
+              class="bg-gradient-to-br from-green-400 to-green-600 text-white p-6 rounded text-center font-bold"
+            >
+              Auto
+            </div>
+            <div
+              class="bg-gradient-to-br from-green-400 to-green-600 text-white p-6 rounded text-center font-bold"
+            >
+              Fit
+            </div>
+            <div
+              class="bg-gradient-to-br from-green-400 to-green-600 text-white p-6 rounded text-center font-bold"
+            >
+              Grid
+            </div>
+            <div
+              class="bg-gradient-to-br from-green-400 to-green-600 text-white p-6 rounded text-center font-bold"
+            >
+              Responsive
+            </div>
+          </div>
+          <p class="text-sm text-gray-600 mt-3">
+            Automatically adjusts column count based on available space!
+          </p>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

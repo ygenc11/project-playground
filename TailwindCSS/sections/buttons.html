@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Buttons</title>
+    <link href="/dist/style.css" rel="stylesheet" />
+    <script src="/components/navbar.js"></script>
+  </head>
+  <body class="bg-gradient-to-br from-slate-50 to-green-50">
+    <navbar-component></navbar-component>
+    <div class="max-w-6xl mx-auto px-6 py-12">
+      <h1 class="text-4xl font-bold text-gray-900 mb-8">Buttons</h1>
+
+      <!-- Basic Buttons -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Basic Buttons
+        </h2>
+        <div class="flex flex-wrap gap-4">
+          <button
+            class="bg-blue-500 text-white px-6 py-2 rounded hover:bg-blue-600"
+          >
+            Primary
+          </button>
+          <button
+            class="bg-purple-500 text-white px-6 py-2 rounded hover:bg-purple-600"
+          >
+            Secondary
+          </button>
+          <button
+            class="bg-green-500 text-white px-6 py-2 rounded hover:bg-green-600"
+          >
+            Success
+          </button>
+          <button
+            class="bg-red-500 text-white px-6 py-2 rounded hover:bg-red-600"
+          >
+            Danger
+          </button>
+          <button
+            class="bg-yellow-500 text-white px-6 py-2 rounded hover:bg-yellow-600"
+          >
+            Warning
+          </button>
+          <button
+            class="bg-gray-500 text-white px-6 py-2 rounded hover:bg-gray-600"
+          >
+            Neutral
+          </button>
+        </div>
+      </section>
+
+      <!-- Button Sizes -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Button Sizes
+        </h2>
+        <div class="flex flex-wrap items-center gap-4">
+          <button
+            class="bg-blue-500 text-white px-3 py-1 rounded text-xs hover:bg-blue-600"
+          >
+            Extra Small
+          </button>
+          <button
+            class="bg-blue-500 text-white px-4 py-2 rounded text-sm hover:bg-blue-600"
+          >
+            Small
+          </button>
+          <button
+            class="bg-blue-500 text-white px-6 py-2 rounded hover:bg-blue-600"
+          >
+            Medium
+          </button>
+          <button
+            class="bg-blue-500 text-white px-8 py-3 rounded text-lg hover:bg-blue-600"
+          >
+            Large
+          </button>
+          <button
+            class="bg-blue-500 text-white px-10 py-4 rounded text-xl hover:bg-blue-600"
+          >
+            Extra Large
+          </button>
+        </div>
+      </section>
+
+      <!-- Outline Buttons -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Outline Buttons
+        </h2>
+        <div class="flex flex-wrap gap-4">
+          <button
+            class="border-2 border-blue-500 text-blue-500 px-6 py-2 rounded hover:bg-blue-500 hover:text-white transition"
+          >
+            Blue
+          </button>
+          <button
+            class="border-2 border-purple-500 text-purple-500 px-6 py-2 rounded hover:bg-purple-500 hover:text-white transition"
+          >
+            Purple
+          </button>
+          <button
+            class="border-2 border-green-500 text-green-500 px-6 py-2 rounded hover:bg-green-500 hover:text-white transition"
+          >
+            Green
+          </button>
+          <button
+            class="border-2 border-red-500 text-red-500 px-6 py-2 rounded hover:bg-red-500 hover:text-white transition"
+          >
+            Red
+          </button>
+          <button
+            class="border-2 border-pink-500 text-pink-500 px-6 py-2 rounded hover:bg-pink-500 hover:text-white transition"
+          >
+            Pink
+          </button>
+        </div>
+      </section>
+
+      <!-- Rounded Buttons -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Rounded Styles
+        </h2>
+        <div class="flex flex-wrap gap-4">
+          <button
+            class="bg-blue-500 text-white px-6 py-2 rounded-none hover:bg-blue-600"
+          >
+            Square
+          </button>
+          <button
+            class="bg-purple-500 text-white px-6 py-2 rounded-md hover:bg-purple-600"
+          >
+            Rounded
+          </button>
+          <button
+            class="bg-pink-500 text-white px-6 py-2 rounded-lg hover:bg-pink-600"
+          >
+            Large Rounded
+          </button>
+          <button
+            class="bg-green-500 text-white px-6 py-2 rounded-xl hover:bg-green-600"
+          >
+            XL Rounded
+          </button>
+          <button
+            class="bg-orange-500 text-white px-6 py-2 rounded-full hover:bg-orange-600"
+          >
+            Pill
+          </button>
+        </div>
+      </section>
+
+      <!-- Gradient Buttons -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Gradient Buttons
+        </h2>
+        <div class="flex flex-wrap gap-4">
+          <button
+            class="bg-gradient-to-r from-blue-500 to-purple-600 text-white px-6 py-2 rounded-lg hover:from-blue-600 hover:to-purple-700 transition"
+          >
+            Blue to Purple
+          </button>
+          <button
+            class="bg-gradient-to-r from-pink-500 to-red-600 text-white px-6 py-2 rounded-lg hover:from-pink-600 hover:to-red-700 transition"
+          >
+            Pink to Red
+          </button>
+          <button
+            class="bg-gradient-to-r from-green-400 to-cyan-500 text-white px-6 py-2 rounded-lg hover:from-green-500 hover:to-cyan-600 transition"
+          >
+            Green to Cyan
+          </button>
+          <button
+            class="bg-gradient-to-r from-yellow-400 to-orange-500 text-white px-6 py-2 rounded-lg hover:from-yellow-500 hover:to-orange-600 transition"
+          >
+            Yellow to Orange
+          </button>
+        </div>
+      </section>
+
+      <!-- Shadow Buttons -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Shadow Effects
+        </h2>
+        <div class="flex flex-wrap gap-4">
+          <button
+            class="bg-blue-500 text-white px-6 py-3 rounded-lg shadow-md hover:shadow-xl transition"
+          >
+            Shadow MD
+          </button>
+          <button
+            class="bg-purple-500 text-white px-6 py-3 rounded-lg shadow-lg hover:shadow-2xl transition"
+          >
+            Shadow LG
+          </button>
+          <button
+            class="bg-pink-500 text-white px-6 py-3 rounded-lg shadow-xl hover:shadow-2xl transition"
+          >
+            Shadow XL
+          </button>
+          <button
+            class="bg-green-500 text-white px-6 py-3 rounded-lg shadow-lg shadow-green-500/50 hover:shadow-xl hover:shadow-green-500/60 transition"
+          >
+            Colored Shadow
+          </button>
+        </div>
+      </section>
+
+      <!-- Icon Buttons -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          With Icons (Emojis)
+        </h2>
+        <div class="flex flex-wrap gap-4">
+          <button
+            class="bg-blue-500 text-white px-6 py-2 rounded-lg hover:bg-blue-600 flex items-center gap-2"
+          >
+            <span>📧</span> Email
+          </button>
+          <button
+            class="bg-green-500 text-white px-6 py-2 rounded-lg hover:bg-green-600 flex items-center gap-2"
+          >
+            <span>✓</span> Success
+          </button>
+          <button
+            class="bg-red-500 text-white px-6 py-2 rounded-lg hover:bg-red-600 flex items-center gap-2"
+          >
+            <span>🗑️</span> Delete
+          </button>
+          <button
+            class="bg-purple-500 text-white px-6 py-2 rounded-lg hover:bg-purple-600 flex items-center gap-2"
+          >
+            <span>⚙️</span> Settings
+          </button>
+        </div>
+      </section>
+
+      <!-- Button States -->
+      <section class="bg-white rounded-xl shadow-md p-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Button States
+        </h2>
+        <div class="flex flex-wrap gap-4">
+          <button
+            class="bg-blue-500 text-white px-6 py-2 rounded-lg hover:bg-blue-600 active:scale-95 transition"
+          >
+            Active State
+          </button>
+          <button
+            class="bg-gray-300 text-gray-500 px-6 py-2 rounded-lg cursor-not-allowed"
+            disabled
+          >
+            Disabled
+          </button>
+          <button
+            class="bg-green-500 text-white px-6 py-2 rounded-lg hover:scale-105 transition transform"
+          >
+            Hover Scale
+          </button>
+          <button
+            class="bg-purple-500 text-white px-6 py-2 rounded-lg hover:-translate-y-1 transition transform shadow-md"
+          >
+            Hover Lift
+          </button>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

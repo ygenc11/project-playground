@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Backgrounds & Shadow</title>
+    <link href="/dist/style.css" rel="stylesheet" />
+    <script src="/components/navbar.js"></script>
+  </head>
+  <body class="bg-gradient-to-br from-slate-50 to-pink-50">
+    <navbar-component></navbar-component>
+    <div class="max-w-6xl mx-auto px-6 py-12">
+      <h1 class="text-4xl font-bold text-gray-900 mb-8">
+        Backgrounds & Shadow
+      </h1>
+
+      <!-- Background Colors -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Background Colors
+        </h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+          <div class="bg-red-500 text-white p-6 rounded-lg text-center">
+            bg-red-500
+          </div>
+          <div class="bg-blue-500 text-white p-6 rounded-lg text-center">
+            bg-blue-500
+          </div>
+          <div class="bg-green-500 text-white p-6 rounded-lg text-center">
+            bg-green-500
+          </div>
+          <div class="bg-purple-500 text-white p-6 rounded-lg text-center">
+            bg-purple-500
+          </div>
+          <div class="bg-pink-500 text-white p-6 rounded-lg text-center">
+            bg-pink-500
+          </div>
+          <div class="bg-yellow-500 text-white p-6 rounded-lg text-center">
+            bg-yellow-500
+          </div>
+          <div class="bg-indigo-500 text-white p-6 rounded-lg text-center">
+            bg-indigo-500
+          </div>
+          <div class="bg-gray-700 text-white p-6 rounded-lg text-center">
+            bg-gray-700
+          </div>
+        </div>
+      </section>
+
+      <!-- Gradient Backgrounds -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Gradient Backgrounds
+        </h2>
+        <div class="space-y-4">
+          <div
+            class="bg-gradient-to-r from-blue-500 to-purple-500 text-white p-6 rounded-lg"
+          >
+            bg-gradient-to-r from-blue-500 to-purple-500
+          </div>
+          <div
+            class="bg-gradient-to-br from-pink-400 via-purple-400 to-indigo-500 text-white p-6 rounded-lg"
+          >
+            bg-gradient-to-br from-pink-400 via-purple-400 to-indigo-500
+          </div>
+          <div
+            class="bg-gradient-to-r from-green-400 to-cyan-500 text-white p-6 rounded-lg"
+          >
+            bg-gradient-to-r from-green-400 to-cyan-500
+          </div>
+          <div
+            class="bg-gradient-to-tl from-orange-400 via-red-500 to-pink-500 text-white p-6 rounded-lg"
+          >
+            bg-gradient-to-tl from-orange-400 via-red-500 to-pink-500
+          </div>
+        </div>
+      </section>
+
+      <!-- Shadows -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Box Shadows
+        </h2>
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="bg-white shadow-sm p-6 rounded-lg border">
+            shadow-sm: Small shadow
+          </div>
+          <div class="bg-white shadow p-6 rounded-lg">
+            shadow: Default shadow
+          </div>
+          <div class="bg-white shadow-md p-6 rounded-lg">
+            shadow-md: Medium shadow
+          </div>
+          <div class="bg-white shadow-lg p-6 rounded-lg">
+            shadow-lg: Large shadow
+          </div>
+          <div class="bg-white shadow-xl p-6 rounded-lg">
+            shadow-xl: Extra large shadow
+          </div>
+          <div class="bg-white shadow-2xl p-6 rounded-lg">
+            shadow-2xl: 2X large shadow
+          </div>
+        </div>
+      </section>
+
+      <!-- Colored Shadows -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Colored Shadows
+        </h2>
+        <div class="grid md:grid-cols-3 gap-6">
+          <div
+            class="bg-blue-500 text-white shadow-lg shadow-blue-500/50 p-6 rounded-lg text-center"
+          >
+            Blue Shadow
+          </div>
+          <div
+            class="bg-purple-500 text-white shadow-lg shadow-purple-500/50 p-6 rounded-lg text-center"
+          >
+            Purple Shadow
+          </div>
+          <div
+            class="bg-pink-500 text-white shadow-lg shadow-pink-500/50 p-6 rounded-lg text-center"
+          >
+            Pink Shadow
+          </div>
+          <div
+            class="bg-green-500 text-white shadow-lg shadow-green-500/50 p-6 rounded-lg text-center"
+          >
+            Green Shadow
+          </div>
+          <div
+            class="bg-orange-500 text-white shadow-lg shadow-orange-500/50 p-6 rounded-lg text-center"
+          >
+            Orange Shadow
+          </div>
+          <div
+            class="bg-red-500 text-white shadow-lg shadow-red-500/50 p-6 rounded-lg text-center"
+          >
+            Red Shadow
+          </div>
+        </div>
+      </section>
+
+      <!-- Background Opacity -->
+      <section class="bg-white rounded-xl shadow-md p-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Background Opacity
+        </h2>
+        <div class="bg-gray-200 p-6 rounded-lg grid grid-cols-5 gap-4">
+          <div class="bg-blue-500/10 p-4 rounded text-center text-sm">10%</div>
+          <div class="bg-blue-500/25 p-4 rounded text-center text-sm">25%</div>
+          <div class="bg-blue-500/50 p-4 rounded text-center text-sm">50%</div>
+          <div
+            class="bg-blue-500/75 p-4 rounded text-center text-sm text-white"
+          >
+            75%
+          </div>
+          <div class="bg-blue-500 p-4 rounded text-center text-sm text-white">
+            100%
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

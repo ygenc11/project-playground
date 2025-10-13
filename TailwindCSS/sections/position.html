@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Position</title>
+    <link href="/dist/style.css" rel="stylesheet" />
+    <script src="/components/navbar.js"></script>
+  </head>
+  <body class="bg-gradient-to-br from-slate-50 to-yellow-50">
+    <navbar-component></navbar-component>
+    <div class="max-w-6xl mx-auto px-6 py-12">
+      <h1 class="text-4xl font-bold text-gray-900 mb-8">Position</h1>
+
+      <!-- Static -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Static (Default)
+        </h2>
+        <div class="bg-gray-100 p-6 rounded-lg">
+          <div class="static bg-blue-500 text-white p-4 rounded">
+            static: Default positioning (normal flow)
+          </div>
+        </div>
+      </section>
+
+      <!-- Relative -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Relative
+        </h2>
+        <div class="bg-gray-100 p-6 rounded-lg h-32 relative">
+          <div
+            class="relative top-4 left-8 bg-purple-500 text-white p-4 rounded inline-block"
+          >
+            relative top-4 left-8: Moved from original position
+          </div>
+        </div>
+      </section>
+
+      <!-- Absolute -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Absolute
+        </h2>
+        <div class="bg-gray-100 p-6 rounded-lg h-48 relative">
+          <p class="text-sm text-gray-600 mb-4">Parent: relative</p>
+          <div
+            class="absolute top-4 left-4 bg-pink-500 text-white p-3 rounded text-sm"
+          >
+            top-4 left-4
+          </div>
+          <div
+            class="absolute top-4 right-4 bg-green-500 text-white p-3 rounded text-sm"
+          >
+            top-4 right-4
+          </div>
+          <div
+            class="absolute bottom-4 left-4 bg-orange-500 text-white p-3 rounded text-sm"
+          >
+            bottom-4 left-4
+          </div>
+          <div
+            class="absolute bottom-4 right-4 bg-blue-500 text-white p-3 rounded text-sm"
+          >
+            bottom-4 right-4
+          </div>
+        </div>
+      </section>
+
+      <!-- Fixed -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Fixed
+        </h2>
+        <div class="bg-gray-100 p-6 rounded-lg">
+          <p class="text-gray-700 mb-3">
+            fixed: Positioned relative to viewport (scroll to see effect)
+          </p>
+          <button
+            onclick="this.nextElementSibling.classList.toggle('hidden')"
+            class="px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600"
+          >
+            Toggle Fixed Element
+          </button>
+          <div
+            class="hidden fixed bottom-8 right-8 bg-gradient-to-r from-purple-500 to-pink-500 text-white p-4 rounded-lg shadow-2xl z-50"
+          >
+            Fixed Position Element!
+          </div>
+        </div>
+      </section>
+
+      <!-- Sticky -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Sticky
+        </h2>
+        <div class="bg-gray-100 rounded-lg overflow-auto" style="height: 300px">
+          <div
+            class="sticky top-0 bg-gradient-to-r from-blue-500 to-purple-500 text-white p-4 z-10 shadow-md"
+          >
+            sticky top-0: This header sticks to top when scrolling
+          </div>
+          <div class="p-6 space-y-4">
+            <p class="bg-white p-4 rounded">Content 1</p>
+            <p class="bg-white p-4 rounded">Content 2</p>
+            <p class="bg-white p-4 rounded">Content 3</p>
+            <p class="bg-white p-4 rounded">Content 4</p>
+            <p class="bg-white p-4 rounded">Content 5</p>
+            <p class="bg-white p-4 rounded">Content 6</p>
+            <p class="bg-white p-4 rounded">Content 7</p>
+            <p class="bg-white p-4 rounded">Content 8</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Z-Index -->
+      <section class="bg-white rounded-xl shadow-md p-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Z-Index (Stacking Order)
+        </h2>
+        <div class="bg-gray-100 p-6 rounded-lg h-64 relative">
+          <div
+            class="absolute top-8 left-8 z-10 bg-blue-500 text-white p-6 rounded shadow-lg"
+          >
+            z-10
+          </div>
+          <div
+            class="absolute top-16 left-16 z-20 bg-purple-500 text-white p-6 rounded shadow-lg"
+          >
+            z-20
+          </div>
+          <div
+            class="absolute top-24 left-24 z-30 bg-pink-500 text-white p-6 rounded shadow-lg"
+          >
+            z-30
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

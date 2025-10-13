@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Spacing</title>
+    <link href="/dist/style.css" rel="stylesheet" />
+    <script src="/components/navbar.js"></script>
+  </head>
+  <body class="bg-gradient-to-br from-slate-50 to-green-50">
+    <navbar-component></navbar-component>
+    <div class="max-w-6xl mx-auto px-6 py-12">
+      <h1 class="text-4xl font-bold text-gray-900 mb-8">Spacing</h1>
+
+      <!-- Padding -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Padding
+        </h2>
+        <div class="space-y-4">
+          <div class="bg-blue-100 rounded">
+            <div class="p-2 bg-blue-500 text-white rounded inline-block">
+              p-2: All sides padding
+            </div>
+          </div>
+          <div class="bg-purple-100 rounded">
+            <div class="p-4 bg-purple-500 text-white rounded inline-block">
+              p-4: Medium padding
+            </div>
+          </div>
+          <div class="bg-pink-100 rounded">
+            <div class="px-6 py-3 bg-pink-500 text-white rounded inline-block">
+              px-6 py-3: Horizontal & Vertical
+            </div>
+          </div>
+          <div class="bg-green-100 rounded">
+            <div
+              class="pt-8 pb-4 px-6 bg-green-500 text-white rounded inline-block"
+            >
+              pt-8 pb-4 px-6: Individual sides
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Margin -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Margin
+        </h2>
+        <div class="bg-gray-50 p-6 rounded-lg">
+          <div class="mb-4 p-4 bg-blue-500 text-white rounded">
+            mb-4: Bottom margin
+          </div>
+          <div class="mt-8 mb-4 p-4 bg-purple-500 text-white rounded">
+            mt-8 mb-4: Top & bottom margin
+          </div>
+          <div
+            class="mx-auto w-64 p-4 bg-pink-500 text-white rounded text-center"
+          >
+            mx-auto: Centered with auto margin
+          </div>
+        </div>
+      </section>
+
+      <!-- Space Between -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Space Between
+        </h2>
+        <div class="bg-gray-50 p-6 rounded-lg">
+          <div class="space-y-4">
+            <div class="p-4 bg-blue-500 text-white rounded">Item 1</div>
+            <div class="p-4 bg-purple-500 text-white rounded">
+              Item 2 (space-y-4)
+            </div>
+            <div class="p-4 bg-pink-500 text-white rounded">Item 3</div>
+          </div>
+        </div>
+        <div class="bg-gray-50 p-6 rounded-lg mt-6">
+          <div class="flex space-x-4">
+            <div class="p-4 bg-green-500 text-white rounded">A</div>
+            <div class="p-4 bg-teal-500 text-white rounded">B (space-x-4)</div>
+            <div class="p-4 bg-cyan-500 text-white rounded">C</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gap -->
+      <section class="bg-white rounded-xl shadow-md p-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Gap (for Grid & Flex)
+        </h2>
+        <div class="bg-gray-50 p-6 rounded-lg mb-6">
+          <p class="text-sm text-gray-600 mb-3">gap-4 with flex</p>
+          <div class="flex gap-4 flex-wrap">
+            <div class="p-4 bg-blue-500 text-white rounded">Item 1</div>
+            <div class="p-4 bg-purple-500 text-white rounded">Item 2</div>
+            <div class="p-4 bg-pink-500 text-white rounded">Item 3</div>
+            <div class="p-4 bg-green-500 text-white rounded">Item 4</div>
+          </div>
+        </div>
+        <div class="bg-gray-50 p-6 rounded-lg">
+          <p class="text-sm text-gray-600 mb-3">gap-6 with grid</p>
+          <div class="grid grid-cols-3 gap-6">
+            <div class="p-4 bg-orange-500 text-white rounded text-center">
+              1
+            </div>
+            <div class="p-4 bg-red-500 text-white rounded text-center">2</div>
+            <div class="p-4 bg-pink-500 text-white rounded text-center">3</div>
+            <div class="p-4 bg-purple-500 text-white rounded text-center">
+              4
+            </div>
+            <div class="p-4 bg-blue-500 text-white rounded text-center">5</div>
+            <div class="p-4 bg-green-500 text-white rounded text-center">6</div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

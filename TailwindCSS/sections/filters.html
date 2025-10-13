@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Filters & Effects</title>
+    <link href="/dist/style.css" rel="stylesheet" />
+    <script src="/components/navbar.js"></script>
+  </head>
+  <body class="bg-gradient-to-br from-slate-50 to-rose-50">
+    <navbar-component></navbar-component>
+    <div class="max-w-6xl mx-auto px-6 py-12">
+      <h1 class="text-4xl font-bold text-gray-900 mb-8">Filters & Effects</h1>
+
+      <!-- Blur -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Blur
+        </h2>
+        <div class="grid md:grid-cols-3 lg:grid-cols-5 gap-4">
+          <div
+            class="bg-gradient-to-br from-blue-400 to-blue-600 text-white p-6 rounded-lg text-center blur-none"
+          >
+            <p class="font-bold">blur-none</p>
+          </div>
+          <div
+            class="bg-gradient-to-br from-purple-400 to-purple-600 text-white p-6 rounded-lg text-center blur-sm"
+          >
+            <p class="font-bold">blur-sm</p>
+          </div>
+          <div
+            class="bg-gradient-to-br from-pink-400 to-pink-600 text-white p-6 rounded-lg text-center blur"
+          >
+            <p class="font-bold">blur</p>
+          </div>
+          <div
+            class="bg-gradient-to-br from-green-400 to-green-600 text-white p-6 rounded-lg text-center blur-md"
+          >
+            <p class="font-bold">blur-md</p>
+          </div>
+          <div
+            class="bg-gradient-to-br from-orange-400 to-orange-600 text-white p-6 rounded-lg text-center blur-lg"
+          >
+            <p class="font-bold">blur-lg</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Brightness -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Brightness
+        </h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-4">
+          <div
+            class="bg-gradient-to-br from-blue-500 to-blue-700 text-white p-6 rounded-lg text-center brightness-50"
+          >
+            <p class="font-bold">brightness-50</p>
+          </div>
+          <div
+            class="bg-gradient-to-br from-purple-500 to-purple-700 text-white p-6 rounded-lg text-center brightness-75"
+          >
+            <p class="font-bold">brightness-75</p>
+          </div>
+          <div
+            class="bg-gradient-to-br from-pink-500 to-pink-700 text-white p-6 rounded-lg text-center brightness-100"
+          >
+            <p class="font-bold">brightness-100</p>
+          </div>
+          <div
+            class="bg-gradient-to-br from-green-500 to-green-700 text-white p-6 rounded-lg text-center brightness-125"
+          >
+            <p class="font-bold">brightness-125</p>
+          </div>
+          <div
+            class="bg-gradient-to-br from-orange-500 to-orange-700 text-white p-6 rounded-lg text-center brightness-150"
+          >
+            <p class="font-bold">brightness-150</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contrast -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Contrast
+        </h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-4">
+          <div
+            class="bg-gradient-to-br from-blue-400 to-blue-600 text-white p-6 rounded-lg text-center contrast-50"
+          >
+            <p class="font-bold">contrast-50</p>
+          </div>
+          <div
+            class="bg-gradient-to-br from-purple-400 to-purple-600 text-white p-6 rounded-lg text-center contrast-75"
+          >
+            <p class="font-bold">contrast-75</p>
+          </div>
+          <div
+            class="bg-gradient-to-br from-pink-400 to-pink-600 text-white p-6 rounded-lg text-center contrast-100"
+          >
+            <p class="font-bold">contrast-100</p>
+          </div>
+          <div
+            class="bg-gradient-to-br from-green-400 to-green-600 text-white p-6 rounded-lg text-center contrast-125"
+          >
+            <p class="font-bold">contrast-125</p>
+          </div>
+          <div
+            class="bg-gradient-to-br from-orange-400 to-orange-600 text-white p-6 rounded-lg text-center contrast-150"
+          >
+            <p class="font-bold">contrast-150</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Grayscale & Sepia -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Grayscale & Sepia
+        </h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="bg-gray-50 p-4 rounded-lg text-center">
+            <p class="font-semibold mb-3 text-sm">Original</p>
+            <div
+              class="bg-gradient-to-br from-pink-400 via-purple-400 to-blue-400 h-32 rounded-lg"
+            ></div>
+          </div>
+          <div class="bg-gray-50 p-4 rounded-lg text-center">
+            <p class="font-semibold mb-3 text-sm">grayscale</p>
+            <div
+              class="bg-gradient-to-br from-pink-400 via-purple-400 to-blue-400 h-32 rounded-lg grayscale"
+            ></div>
+          </div>
+          <div class="bg-gray-50 p-4 rounded-lg text-center">
+            <p class="font-semibold mb-3 text-sm">sepia</p>
+            <div
+              class="bg-gradient-to-br from-pink-400 via-purple-400 to-blue-400 h-32 rounded-lg sepia"
+            ></div>
+          </div>
+          <div class="bg-gray-50 p-4 rounded-lg text-center">
+            <p class="font-semibold mb-3 text-sm">invert</p>
+            <div
+              class="bg-gradient-to-br from-pink-400 via-purple-400 to-blue-400 h-32 rounded-lg invert"
+            ></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Saturate -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Saturation
+        </h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-4">
+          <div
+            class="bg-gradient-to-br from-pink-400 to-orange-400 text-white p-6 rounded-lg text-center saturate-0"
+          >
+            <p class="font-bold">saturate-0</p>
+          </div>
+          <div
+            class="bg-gradient-to-br from-pink-400 to-orange-400 text-white p-6 rounded-lg text-center saturate-50"
+          >
+            <p class="font-bold">saturate-50</p>
+          </div>
+          <div
+            class="bg-gradient-to-br from-pink-400 to-orange-400 text-white p-6 rounded-lg text-center saturate-100"
+          >
+            <p class="font-bold">saturate-100</p>
+          </div>
+          <div
+            class="bg-gradient-to-br from-pink-400 to-orange-400 text-white p-6 rounded-lg text-center saturate-150"
+          >
+            <p class="font-bold">saturate-150</p>
+          </div>
+          <div
+            class="bg-gradient-to-br from-pink-400 to-orange-400 text-white p-6 rounded-lg text-center saturate-200"
+          >
+            <p class="font-bold">saturate-200</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Hue Rotate -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Hue Rotate
+        </h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div
+            class="bg-gradient-to-br from-blue-500 to-purple-500 text-white p-6 rounded-lg text-center hue-rotate-0"
+          >
+            <p class="font-bold">hue-rotate-0</p>
+          </div>
+          <div
+            class="bg-gradient-to-br from-blue-500 to-purple-500 text-white p-6 rounded-lg text-center hue-rotate-30"
+          >
+            <p class="font-bold">hue-rotate-30</p>
+          </div>
+          <div
+            class="bg-gradient-to-br from-blue-500 to-purple-500 text-white p-6 rounded-lg text-center hue-rotate-90"
+          >
+            <p class="font-bold">hue-rotate-90</p>
+          </div>
+          <div
+            class="bg-gradient-to-br from-blue-500 to-purple-500 text-white p-6 rounded-lg text-center hue-rotate-180"
+          >
+            <p class="font-bold">hue-rotate-180</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Backdrop Blur -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Backdrop Blur (Glass Effect)
+        </h2>
+        <div
+          class="relative h-64 bg-gradient-to-br from-blue-400 via-purple-500 to-pink-500 rounded-xl overflow-hidden"
+        >
+          <div
+            class="absolute inset-0 flex items-center justify-center gap-4 p-6"
+          >
+            <div
+              class="bg-white/30 backdrop-blur-sm p-6 rounded-xl border border-white/50"
+            >
+              <p class="text-white font-bold">backdrop-blur-sm</p>
+            </div>
+            <div
+              class="bg-white/30 backdrop-blur-md p-6 rounded-xl border border-white/50"
+            >
+              <p class="text-white font-bold">backdrop-blur-md</p>
+            </div>
+            <div
+              class="bg-white/30 backdrop-blur-lg p-6 rounded-xl border border-white/50"
+            >
+              <p class="text-white font-bold">backdrop-blur-lg</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Filter Demo -->
+      <section class="bg-white rounded-xl shadow-md p-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Interactive Filter Effects
+        </h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="relative group cursor-pointer">
+            <div
+              class="bg-gradient-to-br from-blue-400 to-blue-600 p-8 rounded-xl text-white text-center transition-all duration-300 group-hover:blur-none blur-sm"
+            >
+              <p class="font-bold text-lg">Hover to Focus</p>
+            </div>
+          </div>
+          <div class="relative group cursor-pointer">
+            <div
+              class="bg-gradient-to-br from-purple-400 to-purple-600 p-8 rounded-xl text-white text-center transition-all duration-300 grayscale group-hover:grayscale-0"
+            >
+              <p class="font-bold text-lg">Hover for Color</p>
+            </div>
+          </div>
+          <div class="relative group cursor-pointer">
+            <div
+              class="bg-gradient-to-br from-pink-400 to-pink-600 p-8 rounded-xl text-white text-center transition-all duration-300 brightness-75 group-hover:brightness-110"
+            >
+              <p class="font-bold text-lg">Hover to Brighten</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

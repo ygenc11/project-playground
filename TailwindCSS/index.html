@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="/dist/style.css" rel="stylesheet" />
+    <script src="/components/navbar.js"></script>
+    <title>Document</title>
+  </head>
+  <body class="bg-gradient-to-br from-slate-50 to-blue-50">
+    <navbar-component></navbar-component>
+
+    <!-- Hero Section -->
+    <div class="max-w-6xl mx-auto px-6 py-16">
+      <div class="text-center mb-16">
+        <h1
+          class="text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-purple-600 mb-4"
+        >
+          Tailwind CSS Demo Projesi
+        </h1>
+        <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+          Utility-first CSS framework ile modern arayüzler oluşturmayı öğrenin
+        </p>
+      </div>
+
+      <!-- Info Card -->
+      <div
+        class="bg-white rounded-2xl shadow-xl p-8 mb-12 border border-gray-100"
+      >
+        <div class="flex items-start gap-4 mb-6">
+          <div
+            class="w-12 h-12 bg-gradient-to-br from-blue-500 to-purple-500 rounded-lg flex items-center justify-center text-white text-2xl font-bold flex-shrink-0"
+          >
+            T
+          </div>
+          <div>
+            <h2 class="text-2xl font-bold text-gray-900 mb-2">
+              Tailwind CSS Nedir?
+            </h2>
+            <p class="text-gray-600 leading-relaxed">
+              Tailwind CSS, utility-first (yardımcı sınıf öncelikli) bir CSS
+              framework'üdür. Geleneksel CSS yazmak yerine, önceden tanımlanmış
+              küçük utility sınıfları kullanarak hızlı bir şekilde modern,
+              responsive arayüzler oluşturmanızı sağlar.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-4 mt-6">
+          <div class="bg-blue-50 rounded-lg p-4">
+            <div class="text-blue-600 font-semibold mb-1">⚡ Hızlı</div>
+            <div class="text-sm text-gray-600">
+              Önceden tanımlanmış sınıflar
+            </div>
+          </div>
+          <div class="bg-purple-50 rounded-lg p-4">
+            <div class="text-purple-600 font-semibold mb-1">🎨 Esnek</div>
+            <div class="text-sm text-gray-600">Kolayca özelleştirilebilir</div>
+          </div>
+          <div class="bg-green-50 rounded-lg p-4">
+            <div class="text-green-600 font-semibold mb-1">📱 Responsive</div>
+            <div class="text-sm text-gray-600">Mobil öncelikli tasarım</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sections Grid -->
+      <h2 class="text-3xl font-bold text-gray-900 mb-6">Proje Bölümleri</h2>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <a
+          href="/sections/colors.html"
+          class="group bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 p-6 border border-gray-100 hover:border-blue-300"
+        >
+          <div
+            class="w-12 h-12 bg-gradient-to-br from-pink-400 to-red-500 rounded-lg mb-4 group-hover:scale-110 transition-transform"
+          ></div>
+          <h3 class="text-xl font-bold text-gray-900 mb-2">Colors</h3>
+          <p class="text-gray-600 text-sm">
+            Text, background, border ve shadow renkleri
+          </p>
+        </a>
+
+        <a
+          href="/sections/typography.html"
+          class="group bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 p-6 border border-gray-100 hover:border-purple-300"
+        >
+          <div
+            class="w-12 h-12 bg-gradient-to-br from-purple-400 to-indigo-500 rounded-lg mb-4 group-hover:scale-110 transition-transform"
+          ></div>
+          <h3 class="text-xl font-bold text-gray-900 mb-2">Typography</h3>
+          <p class="text-gray-600 text-sm">
+            Font boyutları, ağırlıkları ve stilleri
+          </p>
+        </a>
+
+        <a
+          href="/sections/sizing.html"
+          class="group bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 p-6 border border-gray-100 hover:border-blue-300"
+        >
+          <div
+            class="w-12 h-12 bg-gradient-to-br from-blue-400 to-cyan-500 rounded-lg mb-4 group-hover:scale-110 transition-transform"
+          ></div>
+          <h3 class="text-xl font-bold text-gray-900 mb-2">Sizing</h3>
+          <p class="text-gray-600 text-sm">Width, height ve boyutlandırma</p>
+        </a>
+
+        <a
+          href="/sections/spacing.html"
+          class="group bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 p-6 border border-gray-100 hover:border-green-300"
+        >
+          <div
+            class="w-12 h-12 bg-gradient-to-br from-green-400 to-emerald-500 rounded-lg mb-4 group-hover:scale-110 transition-transform"
+          ></div>
+          <h3 class="text-xl font-bold text-gray-900 mb-2">Spacing</h3>
+          <p class="text-gray-600 text-sm">Margin ve padding değerleri</p>
+        </a>
+
+        <a
+          href="/sections/position.html"
+          class="group bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 p-6 border border-gray-100 hover:border-yellow-300"
+        >
+          <div
+            class="w-12 h-12 bg-gradient-to-br from-yellow-400 to-orange-500 rounded-lg mb-4 group-hover:scale-110 transition-transform"
+          ></div>
+          <h3 class="text-xl font-bold text-gray-900 mb-2">Position</h3>
+          <p class="text-gray-600 text-sm">
+            Relative, absolute, fixed konumlandırma
+          </p>
+        </a>
+
+        <a
+          href="/sections/backgrounds.html"
+          class="group bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 p-6 border border-gray-100 hover:border-pink-300"
+        >
+          <div
+            class="w-12 h-12 bg-gradient-to-br from-pink-400 to-purple-500 rounded-lg mb-4 group-hover:scale-110 transition-transform"
+          ></div>
+          <h3 class="text-xl font-bold text-gray-900 mb-2">
+            Backgrounds & Shadow
+          </h3>
+          <p class="text-gray-600 text-sm">
+            Arka plan renkleri ve gölge efektleri
+          </p>
+        </a>
+
+        <a
+          href="/sections/borders.html"
+          class="group bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 p-6 border border-gray-100 hover:border-indigo-300"
+        >
+          <div
+            class="w-12 h-12 bg-gradient-to-br from-indigo-400 to-blue-500 rounded-lg mb-4 group-hover:scale-110 transition-transform"
+          ></div>
+          <h3 class="text-xl font-bold text-gray-900 mb-2">Borders</h3>
+          <p class="text-gray-600 text-sm">
+            Border stilleri, kalınlıkları ve radius
+          </p>
+        </a>
+
+        <a
+          href="/sections/buttons.html"
+          class="group bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 p-6 border border-gray-100 hover:border-green-300"
+        >
+          <div
+            class="w-12 h-12 bg-gradient-to-br from-green-400 to-teal-500 rounded-lg mb-4 group-hover:scale-110 transition-transform"
+          ></div>
+          <h3 class="text-xl font-bold text-gray-900 mb-2">Buttons</h3>
+          <p class="text-gray-600 text-sm">
+            Button tasarımları ve hover efektleri
+          </p>
+        </a>
+
+        <a
+          href="/sections/tables.html"
+          class="group bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 p-6 border border-gray-100 hover:border-orange-300"
+        >
+          <div
+            class="w-12 h-12 bg-gradient-to-br from-orange-400 to-red-500 rounded-lg mb-4 group-hover:scale-110 transition-transform"
+          ></div>
+          <h3 class="text-xl font-bold text-gray-900 mb-2">Tables</h3>
+          <p class="text-gray-600 text-sm">Tablo stillendirme örnekleri</p>
+        </a>
+
+        <a
+          href="/sections/breakpoints.html"
+          class="group bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 p-6 border border-gray-100 hover:border-indigo-300"
+        >
+          <div
+            class="w-12 h-12 bg-gradient-to-br from-indigo-400 to-purple-500 rounded-lg mb-4 group-hover:scale-110 transition-transform"
+          ></div>
+          <h3 class="text-xl font-bold text-gray-900 mb-2">Breakpoints</h3>
+          <p class="text-gray-600 text-sm">
+            Responsive tasarım breakpoint'leri
+          </p>
+        </a>
+
+        <a
+          href="/sections/containers.html"
+          class="group bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 p-6 border border-gray-100 hover:border-cyan-300"
+        >
+          <div
+            class="w-12 h-12 bg-gradient-to-br from-cyan-400 to-blue-500 rounded-lg mb-4 group-hover:scale-110 transition-transform"
+          ></div>
+          <h3 class="text-xl font-bold text-gray-900 mb-2">Containers</h3>
+          <p class="text-gray-600 text-sm">Container ve overflow yönetimi</p>
+        </a>
+
+        <a
+          href="/sections/flexbox.html"
+          class="group bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 p-6 border border-gray-100 hover:border-teal-300"
+        >
+          <div
+            class="w-12 h-12 bg-gradient-to-br from-teal-400 to-green-500 rounded-lg mb-4 group-hover:scale-110 transition-transform"
+          ></div>
+          <h3 class="text-xl font-bold text-gray-900 mb-2">Flexbox</h3>
+          <p class="text-gray-600 text-sm">Flex layout ve hizalama</p>
+        </a>
+
+        <a
+          href="/sections/grids.html"
+          class="group bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 p-6 border border-gray-100 hover:border-emerald-300"
+        >
+          <div
+            class="w-12 h-12 bg-gradient-to-br from-emerald-400 to-teal-500 rounded-lg mb-4 group-hover:scale-110 transition-transform"
+          ></div>
+          <h3 class="text-xl font-bold text-gray-900 mb-2">Grids</h3>
+          <p class="text-gray-600 text-sm">CSS Grid layout sistemleri</p>
+        </a>
+
+        <a
+          href="/sections/animations.html"
+          class="group bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 p-6 border border-gray-100 hover:border-violet-300"
+        >
+          <div
+            class="w-12 h-12 bg-gradient-to-br from-violet-400 to-purple-500 rounded-lg mb-4 group-hover:scale-110 transition-transform"
+          ></div>
+          <h3 class="text-xl font-bold text-gray-900 mb-2">Animations</h3>
+          <p class="text-gray-600 text-sm">Transition ve animasyon efektleri</p>
+        </a>
+
+        <a
+          href="/sections/transforms.html"
+          class="group bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 p-6 border border-gray-100 hover:border-amber-300"
+        >
+          <div
+            class="w-12 h-12 bg-gradient-to-br from-amber-400 to-orange-500 rounded-lg mb-4 group-hover:scale-110 transition-transform"
+          ></div>
+          <h3 class="text-xl font-bold text-gray-900 mb-2">Transforms</h3>
+          <p class="text-gray-600 text-sm">Scale, rotate, translate, skew</p>
+        </a>
+
+        <a
+          href="/sections/filters.html"
+          class="group bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 p-6 border border-gray-100 hover:border-rose-300"
+        >
+          <div
+            class="w-12 h-12 bg-gradient-to-br from-rose-400 to-pink-500 rounded-lg mb-4 group-hover:scale-110 transition-transform"
+          ></div>
+          <h3 class="text-xl font-bold text-gray-900 mb-2">
+            Filters & Effects
+          </h3>
+          <p class="text-gray-600 text-sm">
+            Blur, brightness, contrast ve diğer filtreler
+          </p>
+        </a>
+      </div>
+    </div>
+  </body>
+</html>

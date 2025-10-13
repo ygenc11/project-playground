@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Borders</title>
+    <link href="/dist/style.css" rel="stylesheet" />
+    <script src="/components/navbar.js"></script>
+  </head>
+  <body class="bg-gradient-to-br from-slate-50 to-indigo-50">
+    <navbar-component></navbar-component>
+    <div class="max-w-6xl mx-auto px-6 py-12">
+      <h1 class="text-4xl font-bold text-gray-900 mb-8">Borders</h1>
+
+      <!-- Border Width -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Border Width
+        </h2>
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="border border-blue-500 p-6 rounded-lg text-center">
+            border (1px)
+          </div>
+          <div class="border-2 border-purple-500 p-6 rounded-lg text-center">
+            border-2 (2px)
+          </div>
+          <div class="border-4 border-pink-500 p-6 rounded-lg text-center">
+            border-4 (4px)
+          </div>
+          <div class="border-8 border-green-500 p-6 rounded-lg text-center">
+            border-8 (8px)
+          </div>
+          <div class="border-t-4 border-orange-500 p-6 rounded-lg text-center">
+            border-t-4 (top)
+          </div>
+          <div class="border-x-4 border-red-500 p-6 rounded-lg text-center">
+            border-x-4 (x-axis)
+          </div>
+        </div>
+      </section>
+
+      <!-- Border Radius -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Border Radius
+        </h2>
+        <div class="grid md:grid-cols-3 gap-6">
+          <div
+            class="border-2 border-blue-500 rounded-none bg-blue-50 p-6 text-center"
+          >
+            rounded-none
+          </div>
+          <div
+            class="border-2 border-purple-500 rounded-sm bg-purple-50 p-6 text-center"
+          >
+            rounded-sm
+          </div>
+          <div
+            class="border-2 border-pink-500 rounded bg-pink-50 p-6 text-center"
+          >
+            rounded
+          </div>
+          <div
+            class="border-2 border-green-500 rounded-lg bg-green-50 p-6 text-center"
+          >
+            rounded-lg
+          </div>
+          <div
+            class="border-2 border-orange-500 rounded-xl bg-orange-50 p-6 text-center"
+          >
+            rounded-xl
+          </div>
+          <div
+            class="border-2 border-red-500 rounded-2xl bg-red-50 p-6 text-center"
+          >
+            rounded-2xl
+          </div>
+          <div
+            class="border-2 border-indigo-500 rounded-3xl bg-indigo-50 p-6 text-center"
+          >
+            rounded-3xl
+          </div>
+          <div
+            class="border-2 border-cyan-500 rounded-full bg-cyan-50 p-6 text-center"
+          >
+            rounded-full
+          </div>
+          <div
+            class="border-2 border-teal-500 rounded-tl-3xl bg-teal-50 p-6 text-center"
+          >
+            rounded-tl-3xl
+          </div>
+        </div>
+      </section>
+
+      <!-- Border Colors -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Border Colors
+        </h2>
+        <div class="grid md:grid-cols-4 gap-4">
+          <div class="border-4 border-red-500 p-4 rounded text-center">Red</div>
+          <div class="border-4 border-blue-500 p-4 rounded text-center">
+            Blue
+          </div>
+          <div class="border-4 border-green-500 p-4 rounded text-center">
+            Green
+          </div>
+          <div class="border-4 border-yellow-500 p-4 rounded text-center">
+            Yellow
+          </div>
+          <div class="border-4 border-purple-500 p-4 rounded text-center">
+            Purple
+          </div>
+          <div class="border-4 border-pink-500 p-4 rounded text-center">
+            Pink
+          </div>
+          <div class="border-4 border-indigo-500 p-4 rounded text-center">
+            Indigo
+          </div>
+          <div class="border-4 border-gray-700 p-4 rounded text-center">
+            Gray
+          </div>
+        </div>
+      </section>
+
+      <!-- Border Styles -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Border Styles
+        </h2>
+        <div class="space-y-4">
+          <div class="border-2 border-solid border-blue-500 p-4 rounded">
+            border-solid
+          </div>
+          <div class="border-2 border-dashed border-purple-500 p-4 rounded">
+            border-dashed
+          </div>
+          <div class="border-2 border-dotted border-pink-500 p-4 rounded">
+            border-dotted
+          </div>
+          <div class="border-2 border-double border-green-500 p-4 rounded">
+            border-double
+          </div>
+        </div>
+      </section>
+
+      <!-- Divide -->
+      <section class="bg-white rounded-xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Divide (Between Elements)
+        </h2>
+        <div class="bg-gray-50 p-6 rounded-lg">
+          <div class="divide-y divide-gray-300">
+            <div class="py-3">Item 1</div>
+            <div class="py-3">Item 2 (divide-y)</div>
+            <div class="py-3">Item 3</div>
+          </div>
+        </div>
+        <div class="bg-gray-50 p-6 rounded-lg mt-6">
+          <div class="flex divide-x divide-blue-500">
+            <div class="px-4">Column A</div>
+            <div class="px-4">Column B (divide-x)</div>
+            <div class="px-4">Column C</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ring (Outline) -->
+      <section class="bg-white rounded-xl shadow-md p-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-3">
+          Ring (Focus/Outline)
+        </h2>
+        <div class="grid md:grid-cols-3 gap-6">
+          <button class="ring-2 ring-blue-500 bg-blue-50 p-4 rounded-lg">
+            ring-2 blue
+          </button>
+          <button class="ring-4 ring-purple-500 bg-purple-50 p-4 rounded-lg">
+            ring-4 purple
+          </button>
+          <button
+            class="ring-4 ring-offset-2 ring-pink-500 bg-pink-50 p-4 rounded-lg"
+          >
+            ring with offset
+          </button>
+          <button
+            class="ring-2 ring-green-500 ring-inset bg-green-50 p-4 rounded-lg"
+          >
+            ring-inset
+          </button>
+          <button
+            class="focus:ring-4 focus:ring-orange-500 bg-orange-50 p-4 rounded-lg border border-orange-300"
+          >
+            focus:ring (click me)
+          </button>
+          <button
+            class="focus:ring-4 focus:ring-red-500 focus:ring-offset-2 bg-red-50 p-4 rounded-lg"
+          >
+            focus:ring with offset
+          </button>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>
